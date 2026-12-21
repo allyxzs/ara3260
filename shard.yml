@@ -1,0 +1,10 @@
+name: ara3260
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Basketry Project Planner — plans how much willow rod bundle a basketry project needs, with waste allowance and cost (ARA 3260, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3260:
+    main: src/main.cr
